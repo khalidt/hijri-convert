@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hijri-convert"
+dynamic = ["version"]
+description = "Convert dates between the Islamic (Hijri) and Gregorian calendars, in both directions."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [{ name = "Khalid Alkhaldi" }]
+keywords = ["hijri", "islamic", "gregorian", "calendar", "date", "converter", "umm-al-qura"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: Free for non-commercial use",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/khalidt/hijri-convert"
+"Live demo" = "https://khalidt.github.io/hijri-convert/"
+Repository = "https://github.com/khalidt/hijri-convert"
+Issues = "https://github.com/khalidt/hijri-convert/issues"
+
+[project.scripts]
+hijri-convert = "hijri_convert.cli:main"
+
+[tool.hatch.version]
+path = "src/hijri_convert/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hijri_convert"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/README.md",
+    "/LICENSE",
+]

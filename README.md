@@ -1,8 +1,5 @@
 # hijri-convert
 
-Convert dates between the **Islamic (Hijri)** and **Gregorian** calendars, in both
-directions, with month names in English and Arabic. Pure Python, zero dependencies.
-
 **🌐 Live demo: <https://khalidt.github.io/hijri-convert/>**
 
 
@@ -12,6 +9,12 @@ directions, with month names in English and Arabic. Pure Python, zero dependenci
        alt="Hijri Converter Screenshot"
        width="400">
 </p>
+
+Convert dates between the **Islamic (Hijri)** and **Gregorian** calendars, in both
+directions, with month names in English and Arabic. Pure Python, zero dependencies.
+
+
+
 ---
 
 ## Install

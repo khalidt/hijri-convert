@@ -5,6 +5,13 @@ directions, with month names in English and Arabic. Pure Python, zero dependenci
 
 **🌐 Live demo: <https://khalidt.github.io/hijri-convert/>**
 
+
+<p align="center">
+  <a href="https://khalidt.github.io/hijri-convert/">
+  <img src="docs/sc.png"
+       alt="Hijri Converter Screenshot"
+       width="400">
+</p>
 ---
 
 ## Install

@@ -174,12 +174,10 @@ pytest -v
 
 ## License
 
-© 2026 **Khalid Alkhaldi**
+Copyright © 2026 Khalid Alkhaldi.
 
-This work is licensed under the
-[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
-You are free to share and adapt the material for **non-commercial** purposes, as
-long as you give appropriate credit to Khalid Alkhaldi, link to the license, and
-distribute any derivative work under the same license. See the [`LICENSE`](LICENSE)
-file for the full terms.
+You are free to use, modify, and distribute this software under the terms of the AGPL-3.0 license. Any modified versions that are made available over a network must also make their source code available under the same license.
+
+See the [AGPL-3.0 License](https://www.gnu.org/licenses/agpl-3.0.html) for the full terms.
